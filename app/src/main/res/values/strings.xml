@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">MrPotato</string>
-    <string name="student_name">NAMA: Fadlan Hakiki</string>
-    <string name="student_nim">NIM : 22415011</string>
+    <string name="student_name">Fadlan Hakiki</string>
+    <string name="student_nim">22415011</string>
     <string name="profile_photo_desc">Foto profil mahasiswa</string>
     <string name="label_arms">Tangan</string>
     <string name="label_ears">Telinga</string>
