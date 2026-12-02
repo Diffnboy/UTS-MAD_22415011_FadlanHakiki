@@ -1,9 +1,11 @@
-package com.example.mrpotato;
+package com.example.mrkentang;
 
 import android.os.Bundle;
 import android.view.View;
 import android.widget.CheckBox;
 import android.widget.ImageView;
+import android.util.Log;
+import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -20,7 +22,9 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Log.d(TAG, "onCreate");
         setContentView(R.layout.activity_main);
+
 
         // Ambil referensi ImageView
         imgArms = findViewById(R.id.imgArms);
@@ -47,23 +51,60 @@ public class MainActivity extends AppCompatActivity {
         cbShoes = findViewById(R.id.cbShoes);
 
         // Pasang listener untuk tiap pasangan CheckBox - ImageView
-        bindPart(cbArms, imgArms);
-        bindPart(cbEars, imgEars);
-        bindPart(cbEyes, imgEyes);
-        bindPart(cbEyebrows, imgEyebrows);
-        bindPart(cbGlasses, imgGlasses);
-        bindPart(cbHat, imgHat);
-        bindPart(cbMouth, imgMouth);
-        bindPart(cbMustache, imgMustache);
-        bindPart(cbNose, imgNose);
-        bindPart(cbShoes, imgShoes);
+        bindPart(cbArms, imgArms, getString(R.string.label_arms));
+        bindPart(cbEars, imgEars, getString(R.string.label_ears));
+        bindPart(cbEyes, imgEyes, getString(R.string.label_eyes));
+        bindPart(cbEyebrows, imgEyebrows, getString(R.string.label_eyebrows));
+        bindPart(cbGlasses, imgGlasses, getString(R.string.label_glasses));
+        bindPart(cbHat, imgHat, getString(R.string.label_hat));
+        bindPart(cbMouth, imgMouth, getString(R.string.label_mouth));
+        bindPart(cbMustache, imgMustache, getString(R.string.label_mustache));
+        bindPart(cbNose, imgNose, getString(R.string.label_nose));
+        bindPart(cbShoes, imgShoes, getString(R.string.label_shoes));
 
         syncAllVisibility();
     }
+    @Override
+    protected void onStart() {
+        super.onStart();
+        Log.d(TAG, "onStart");
+    }
 
-    private void bindPart(final CheckBox checkBox, final ImageView imageView) {
-        checkBox.setOnCheckedChangeListener((buttonView, isChecked) ->
-                imageView.setVisibility(isChecked ? View.VISIBLE : View.GONE));
+    @Override
+    protected void onResume() {
+        super.onResume();
+        Log.d(TAG, "onResume");
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        Log.d(TAG, "onPause");
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        Log.d(TAG, "onStop");
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        Log.d(TAG, "onDestroy");
+    }
+
+    private void bindPart(final CheckBox checkBox, final ImageView imageView, final String label) {
+        checkBox.setOnCheckedChangeListener((buttonView, isChecked) -> {
+            imageView.setVisibility(isChecked ? View.VISIBLE : View.GONE);
+
+            String message = isChecked
+                    ? getString(R.string.toast_part_shown, label)
+                    : getString(R.string.toast_part_hidden, label);
+
+            Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
+            Log.d(TAG, label + (isChecked ? " ditampilkan" : " disembunyikan"));
+        });
     }
 
     private void syncAllVisibility() {
