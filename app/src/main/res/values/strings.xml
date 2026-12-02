@@ -1,3 +1,29 @@
 <resources>
-    <string name="app_name">MrKentang</string>
+    <string name="app_name">MrPotato</string>
+    <string name="student_name">NAMA: Fadlan Hakiki</string>
+    <string name="student_nim">NIM : 22415011</string>
+    <string name="profile_photo_desc">Foto profil mahasiswa</string>
+    <string name="label_arms">Tangan</string>
+    <string name="label_ears">Telinga</string>
+    <string name="label_eyes">Mata</string>
+    <string name="label_eyebrows">Alis</string>
+    <string name="label_glasses">Kacamata</string>
+    <string name="label_hat">Topi</string>
+    <string name="label_mouth">Mulut</string>
+    <string name="label_mustache">Kumis</string>
+    <string name="label_nose">Hidung</string>
+    <string name="label_shoes">Sepatu</string>
+    <string name="desc_body">Badan MrPotato</string>
+    <string name="desc_arms">Tangan MrPotato</string>
+    <string name="desc_ears">Telinga MrPotato</string>
+    <string name="desc_eyes">Mata MrPotato</string>
+    <string name="desc_eyebrows">Alis MrPotato</string>
+    <string name="desc_glasses">Kacamata MrPotato</string>
+    <string name="desc_hat">Topi MrPotato</string>
+    <string name="desc_mouth">Mulut MrPotato</string>
+    <string name="desc_mustache">Kumis MrPotato</string>
+    <string name="desc_nose">Hidung MrPotato</string>
+    <string name="desc_shoes">Sepatu MrPotato</string>
+    <string name="toast_part_shown">%1$s ditampilkan</string>
+    <string name="toast_part_hidden">%1$s disembunyikan</string>
 </resources>
