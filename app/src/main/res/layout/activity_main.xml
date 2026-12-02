@@ -38,6 +38,69 @@
             android:text="@string/student_nim"
             android:textSize="@dimen/text_body"
             android:textColor="@color/potato_text" />
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/space_s"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <CheckBox android:id="@+id/cbArms"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_arms" />
+
+                <CheckBox android:id="@+id/cbEars"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_ears" />
+
+                <CheckBox android:id="@+id/cbEyes"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_eyes" />
+
+                <CheckBox android:id="@+id/cbEyebrows"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_eyebrows" />
+
+                <CheckBox android:id="@+id/cbGlasses"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_glasses" />
+
+                <CheckBox android:id="@+id/cbHat"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_hat" />
+
+                <CheckBox android:id="@+id/cbMouth"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_mouth" />
+
+                <CheckBox android:id="@+id/cbMustache"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_mustache" />
+
+                <CheckBox android:id="@+id/cbNose"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_nose" />
+
+                <CheckBox android:id="@+id/cbShoes"
+                    style="@style/Widget.MrPotato.CheckBox"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:checked="true" android:text="@string/label_shoes" />
+            </LinearLayout>
+        </ScrollView>
+
     </LinearLayout>
 
     <FrameLayout
